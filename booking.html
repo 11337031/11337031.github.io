@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>立即訂位 - 流浪貓咪愛心咖啡廳</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+    <div class="booking-container">
+        <h1>立即訂位</h1>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="name">顧客姓名</label>
+                <input type="text" id="name" name="name" placeholder="請輸入姓名" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">連絡電話</label>
+                <input type="tel" id="phone" name="phone" placeholder="請輸入電話號碼" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">預約日期</label>
+                <select id="date" name="date" required>
+                    <option value="" disabled selected>請選擇日期</option>
+                    <option value="Monday">週一 (Monday)</option>
+                    <option value="Tuesday">週二 (Tuesday)</option>
+                    <option value="Wednesday">週三 (Wednesday)</option>
+                    <option value="Thursday">週四 (Thursday)</option>
+                    <option value="Friday">週五 (Friday)</option>
+                    <option value="Saturday">週六 (Saturday)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="time">預約時間</label>
+                <select id="time" name="time" required>
+                    <option value="" disabled selected>請選擇時間</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="13:00">01:00 PM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="15:00">03:00 PM</option>
+                    <option value="16:00">04:00 PM</option>
+                    <option value="17:00">05:00 PM</option>
+                    <option value="18:00">06:00 PM</option>
+                    <option value="19:00">07:00 PM</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="people">預約人數</label>
+                <select id="people" name="people" required>
+                    <option value="" disabled selected>請選擇人數</option>
+                    <option value="1">1 位</option>
+                    <option value="2">2 位</option>
+                    <option value="3">3 位</option>
+                    <option value="4">4 位</option>
+                    <option value="5">5 位以上</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">確認訂位</button>
+            <a href="home.html" class="back-link">返回首頁</a>
+        </form>
+    </div>
+
+</body>
+</html>
