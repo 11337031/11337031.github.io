@@ -1,0 +1,112 @@
+/* 基礎設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+
+body {
+    background-color: #f9f9f9; /* 極淡灰色背景以凸顯白色容器 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 長方形訂位容器 */
+.booking-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px; /* 控制容器寬度，呈現長方形比例 */
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eee;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+/* 表單群組 */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+/* 輸入框與選單樣式 */
+input[type="text"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #333;
+    background-color: #fff;
+    transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #000; /* 聚焦時變為黑色，展現簡約感 */
+}
+
+/* 提交按鈕 */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #000;
+}
+
+/* 返回連結 */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* 響應式調整 */
+@media (max-width: 480px) {
+    .booking-container {
+        padding: 25px 20px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}
